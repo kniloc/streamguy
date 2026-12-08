@@ -29,7 +29,7 @@ import (
 )
 
 const (
-	DefaultWindowWidth  = 400
+	DefaultWindowWidth  = 450
 	DefaultWindowHeight = 100
 	MinWindowHeight     = 60
 	MaxWindowHeight     = 600
